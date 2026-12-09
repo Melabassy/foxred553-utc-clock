@@ -1,0 +1,212 @@
+{
+  "version": "2026-12-09",
+  "schema": {
+    "report": [
+      "mechForce",
+      "xp",
+      "rareChests",
+      "visibleSpeedupMinutes",
+      "regularChests",
+      "unidentifiedExtraChests"
+    ]
+  },
+  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. AP 50/140 are editable.",
+  "creatures": [
+    {
+      "id": "f15",
+      "type": "frost",
+      "level": 15,
+      "genes": 600,
+      "report": [
+        15800,
+        5000,
+        5,
+        30,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "f16",
+      "type": "frost",
+      "level": 16,
+      "genes": 620,
+      "report": [
+        15800,
+        5300,
+        5,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "f17",
+      "type": "frost",
+      "level": 17,
+      "genes": 640,
+      "report": [
+        16000,
+        5600,
+        5,
+        30,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "f18",
+      "type": "frost",
+      "level": 18,
+      "genes": 660,
+      "report": [
+        16000,
+        5600,
+        7,
+        30,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "f19",
+      "type": "frost",
+      "level": 19,
+      "genes": 680,
+      "report": [
+        16000,
+        6200,
+        7,
+        30,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "f20",
+      "type": "frost",
+      "level": 20,
+      "genes": 700,
+      "report": null
+    },
+    {
+      "id": "f21",
+      "type": "frost",
+      "level": 21,
+      "genes": 720,
+      "report": null
+    },
+    {
+      "id": "f22",
+      "type": "frost",
+      "level": 22,
+      "genes": 740,
+      "report": null
+    },
+    {
+      "id": "f23",
+      "type": "frost",
+      "level": 23,
+      "genes": 760,
+      "report": null
+    },
+    {
+      "id": "f24",
+      "type": "frost",
+      "level": 24,
+      "genes": 780,
+      "report": null
+    },
+    {
+      "id": "f25",
+      "type": "frost",
+      "level": 25,
+      "genes": 800,
+      "report": null
+    },
+    {
+      "id": "f26",
+      "type": "frost",
+      "level": 26,
+      "genes": 830,
+      "report": null
+    },
+    {
+      "id": "f27",
+      "type": "frost",
+      "level": 27,
+      "genes": 860,
+      "report": null
+    },
+    {
+      "id": "f28",
+      "type": "frost",
+      "level": 28,
+      "genes": 890,
+      "report": null
+    },
+    {
+      "id": "f29",
+      "type": "frost",
+      "level": 29,
+      "genes": 920,
+      "report": null
+    },
+    {
+      "id": "f30",
+      "type": "frost",
+      "level": 30,
+      "genes": 950,
+      "report": null
+    },
+    {
+      "id": "f31",
+      "type": "frost",
+      "level": 31,
+      "genes": 980,
+      "report": null
+    },
+    {
+      "id": "f32",
+      "type": "frost",
+      "level": 32,
+      "genes": 1010,
+      "report": null
+    },
+    {
+      "id": "f33",
+      "type": "frost",
+      "level": 33,
+      "genes": 1050,
+      "report": null
+    },
+    {
+      "id": "f34",
+      "type": "frost",
+      "level": 34,
+      "genes": 1090,
+      "report": null
+    },
+    {
+      "id": "f35",
+      "type": "frost",
+      "level": 35,
+      "genes": 1130,
+      "report": null
+    },
+    {
+      "id": "s7",
+      "type": "snow",
+      "level": 7,
+      "genes": 2500,
+      "report": [
+        6000,
+        50000,
+        8,
+        60,
+        8,
+        1
+      ]
+    }
+  ]
+}
