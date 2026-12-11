@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11-v4.3",
+  "version": "2026-12-11-v4.4",
   "schema": {
     "report": [
       "mechForce",
@@ -11,7 +11,7 @@
     ],
     "possible": "Same field order as report; approximate readings from Possible Rewards screenshots; null = unknown. Not a battle report."
   },
-  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels. Reports at observed +10% are stored separately. f22 reference 740 is consistent with 814/1.10, not a direct zero-bonus battle report. f22 speedup sample uses 1 minute; 30 minutes also observed. Snow Giant samples show 6000 or 10000 Mech Force; hidden rewards excluded. Gene bonuses do not scale other rewards. V4.3: reward samples are selected independently of gene bonus; matching sample preferred, then reference battle sample, then observed +10% sample, then approximate possible rewards. Do not scale other rewards; missing fields remain null. Level 35 old-season report not merged.",
+  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels. Reports at observed +10% are stored separately. f22 reference 740 is consistent with 814/1.10, not a direct zero-bonus battle report. f22 speedup sample uses 1 minute; 30 minutes also observed. Snow Giant samples show 6000 or 10000 Mech Force; hidden rewards excluded. Gene bonuses do not scale other rewards. V4.3: reward samples are selected independently of gene bonus; matching sample preferred, then reference battle sample, then observed +10% sample, then approximate possible rewards. Do not scale other rewards; missing fields remain null. Level 35 old-season report not merged. V4.4: two Snow Giant Lv.8 battle reports dated 2026-12-11 22:59 and 23:11 show 3300 genes, 10000 Mech Force, 60000 XP, 10 rare chests, 10 regular chests, one visible unidentified chest, and four 15-minute speedups (different types). Reference 3000 inferred from assumed +10% effective bonus; 140 AP assumed, editable. Hidden rewards excluded.",
   "creatures": [
     {
       "id": "f15",
@@ -356,6 +356,23 @@
         2
       ],
       "observedGenes10": 2750
+    },
+    {
+      "id": "s8",
+      "type": "snow",
+      "level": 8,
+      "genes": 3000,
+      "report": null,
+      "report10": [
+        10000,
+        60000,
+        10,
+        60,
+        10,
+        1
+      ],
+      "observedGenes10": 3300,
+      "baseDerived": true
     }
   ],
   "geneBonus": {
