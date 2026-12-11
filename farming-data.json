@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09",
+  "version": "2026-12-11",
   "schema": {
     "report": [
       "mechForce",
@@ -10,7 +10,7 @@
       "unidentifiedExtraChests"
     ]
   },
-  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. AP 50/140 are editable.",
+  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels.",
   "creatures": [
     {
       "id": "f15",
