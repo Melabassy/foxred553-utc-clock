@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11",
+  "version": "2026-12-11-v4.2",
   "schema": {
     "report": [
       "mechForce",
@@ -10,7 +10,7 @@
       "unidentifiedExtraChests"
     ]
   },
-  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels.",
+  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels. Reports at observed +10% are stored separately. f22 reference 740 is consistent with 814/1.10, not a direct zero-bonus battle report. f22 speedup sample uses 1 minute; 30 minutes also observed. Snow Giant samples show 6000 or 10000 Mech Force; hidden rewards excluded. Gene bonuses do not scale other rewards.",
   "creatures": [
     {
       "id": "f15",
@@ -24,7 +24,16 @@
         30,
         0,
         0
-      ]
+      ],
+      "report10": [
+        17300,
+        5500,
+        5,
+        30,
+        0,
+        0
+      ],
+      "observedGenes10": 660
     },
     {
       "id": "f16",
@@ -101,7 +110,17 @@
       "type": "frost",
       "level": 22,
       "genes": 740,
-      "report": null
+      "report": null,
+      "report10": [
+        17800,
+        7800,
+        9,
+        1,
+        0,
+        1
+      ],
+      "observedGenes10": 814,
+      "baseDerived": true
     },
     {
       "id": "f23",
@@ -206,7 +225,23 @@
         60,
         8,
         1
-      ]
+      ],
+      "report10": [
+        6000,
+        50000,
+        8,
+        60,
+        8,
+        2
+      ],
+      "observedGenes10": 2750
     }
-  ]
+  ],
+  "geneBonus": {
+    "snowHuntI_max": 10,
+    "abiogenesisI_max": 5,
+    "observedEffective": 10,
+    "stacking": "unverified",
+    "default": 0
+  }
 }
