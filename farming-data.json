@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11-v4.2",
+  "version": "2026-12-11-v4.3",
   "schema": {
     "report": [
       "mechForce",
@@ -8,9 +8,10 @@
       "visibleSpeedupMinutes",
       "regularChests",
       "unidentifiedExtraChests"
-    ]
+    ],
+    "possible": "Same field order as report; approximate readings from Possible Rewards screenshots; null = unknown. Not a battle report."
   },
-  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels. Reports at observed +10% are stored separately. f22 reference 740 is consistent with 814/1.10, not a direct zero-bonus battle report. f22 speedup sample uses 1 minute; 30 minutes also observed. Snow Giant samples show 6000 or 10000 Mech Force; hidden rewards excluded. Gene bonuses do not scale other rewards.",
+  "notes": "One battle report per confirmed row. Other gene values provisional. Snow Giant report has hidden additional rewards. Updated player-reported AP 40/140 are editable; Frost Beast cost assumed across levels. Reports at observed +10% are stored separately. f22 reference 740 is consistent with 814/1.10, not a direct zero-bonus battle report. f22 speedup sample uses 1 minute; 30 minutes also observed. Snow Giant samples show 6000 or 10000 Mech Force; hidden rewards excluded. Gene bonuses do not scale other rewards. V4.3: reward samples are selected independently of gene bonus; matching sample preferred, then reference battle sample, then observed +10% sample, then approximate possible rewards. Do not scale other rewards; missing fields remain null. Level 35 old-season report not merged.",
   "creatures": [
     {
       "id": "f15",
@@ -96,14 +97,30 @@
       "type": "frost",
       "level": 20,
       "genes": 700,
-      "report": null
+      "report": null,
+      "possible": [
+        16000,
+        6500,
+        7,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f21",
       "type": "frost",
       "level": 21,
       "genes": 720,
-      "report": null
+      "report": null,
+      "possible": [
+        16200,
+        6800,
+        9,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f22",
@@ -127,91 +144,195 @@
       "type": "frost",
       "level": 23,
       "genes": 760,
-      "report": null
+      "report": null,
+      "possible": [
+        16200,
+        7400,
+        9,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f24",
       "type": "frost",
       "level": 24,
       "genes": 780,
-      "report": null
+      "report": null,
+      "possible": [
+        16300,
+        7700,
+        11,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f25",
       "type": "frost",
       "level": 25,
       "genes": 800,
-      "report": null
+      "report": null,
+      "possible": [
+        16300,
+        8000,
+        11,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f26",
       "type": "frost",
       "level": 26,
       "genes": 830,
-      "report": null
+      "report": null,
+      "possible": [
+        16500,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f27",
       "type": "frost",
       "level": 27,
       "genes": 860,
-      "report": null
+      "report": null,
+      "possible": [
+        16500,
+        8600,
+        13,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f28",
       "type": "frost",
       "level": 28,
       "genes": 890,
-      "report": null
+      "report": null,
+      "possible": [
+        16500,
+        9000,
+        13,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f29",
       "type": "frost",
       "level": 29,
       "genes": 920,
-      "report": null
+      "report": null,
+      "possible": [
+        16500,
+        null,
+        13,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f30",
       "type": "frost",
       "level": 30,
       "genes": 950,
-      "report": null
+      "report": null,
+      "possible": [
+        17000,
+        9300,
+        14,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f31",
       "type": "frost",
       "level": 31,
       "genes": 980,
-      "report": null
+      "report": null,
+      "possible": [
+        17000,
+        9600,
+        14,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f32",
       "type": "frost",
       "level": 32,
       "genes": 1010,
-      "report": null
+      "report": null,
+      "possible": [
+        17000,
+        10000,
+        14,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f33",
       "type": "frost",
       "level": 33,
       "genes": 1050,
-      "report": null
+      "report": null,
+      "possible": [
+        17300,
+        10300,
+        null,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f34",
       "type": "frost",
       "level": 34,
       "genes": 1090,
-      "report": null
+      "report": null,
+      "possible": [
+        17300,
+        10500,
+        null,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "f35",
       "type": "frost",
       "level": 35,
       "genes": 1130,
-      "report": null
+      "report": null,
+      "possible": [
+        17300,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     },
     {
       "id": "s7",
